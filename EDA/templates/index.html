@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploratory Data Analysis - Heart Attack Risk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>Data Insights</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#">Overview</a></li>
+                    <li><a href="#demographics">Demographics</a></li>
+                    <li><a href="#risk-factors">Risk Factors</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h1 class="page-title">Heart Attack Risk Analysis</h1>
+                    <p class="page-subtitle">Based on patient demographic and lifestyle data</p>
+                </div>
+            </header>
+
+            <div class="dashboard-container">
+                
+                <section id="demographics" class="section">
+                    <h2 class="section-title">Demographics Overview</h2>
+                    <div class="grid-2">
+                        <div class="card">
+                            <div class="card-header">Age Distribution</div>
+                            <div class="card-body">
+                                <canvas id="ageCountChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header">Gender Distribution</div>
+                            <div class="card-body">
+                                <canvas id="genderCountChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="risk-factors" class="section">
+                    <h2 class="section-title">Risk Factor Analysis</h2>
+                    
+                    <div class="card mb-4">
+                        <div class="card-header">Average Risk by Age</div>
+                        <div class="card-body" style="height: 350px;">
+                            <canvas id="ageRiskChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="grid-2">
+                        <div class="card">
+                            <div class="card-header">Risk by Diabetes Status</div>
+                            <div class="card-body">
+                                <canvas id="diabetesRiskChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header">Risk by Gender</div>
+                            <div class="card-body">
+                                <canvas id="genderRiskChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header">Alcohol Consumption Profile</div>
+                            <div class="card-body">
+                                <canvas id="alcoholCountChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header">Risk by Alcohol Consumption</div>
+                            <div class="card-body">
+                                <canvas id="alcoholRiskChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

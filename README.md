@@ -1,4 +1,4 @@
-# ❤️ Heart Attack Risk Prediction using Machine Learning & PyTorch
+# Heart Attack Risk Prediction using Machine Learning & PyTorch
 
 > An end-to-end Machine Learning project that predicts the risk of heart attack using patient health data. This project compares multiple classical machine learning algorithms with a PyTorch Neural Network and demonstrates why classical ML often outperforms deep learning on structured tabular datasets.
 

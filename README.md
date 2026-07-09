@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Heart disease remains one of the leading causes of death worldwide. Early prediction of heart attack risk can assist healthcare professionals in making informed decisions and encourage preventive care.
 

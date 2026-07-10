@@ -12,7 +12,7 @@ This project builds a complete machine learning pipeline for predicting heart at
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 - Predict whether a patient is at risk of a heart attack.
 - Perform complete data preprocessing and feature engineering.
